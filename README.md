@@ -17,8 +17,6 @@
 
 Physicist and mathematician (Universidad Nacional de Colombia: B.Sc. in Physics 2018–2025, B.Sc. in Mathematics 2020–2025), currently in the ICTP Postgraduate Diploma in Quantitative Life Sciences. Research interests: theory of machine learning, statistical physics of learning and inference, generative models and Monte Carlo sampling, theoretical neuroscience.
 
-🔭 **Currently:** ICTP Postgraduate Diploma Programme — Quantitative Life Sciences.
-
 ---
 
 ### Stack
